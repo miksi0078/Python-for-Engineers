@@ -1,39 +1,51 @@
 # Python for Engineers
 
-**Prepared by Muhammad Ilyas** · BS Artificial Intelligence, University of Central Punjab, Lahore
+### A practical, engineering-oriented Python teaching series
 
-A growing teaching portfolio from one-to-one Python tutoring for a mechanical engineering professional. The course uses practical examples, guided code execution, independent practice and projects to develop programming fundamentals.
+**Prepared by [Muhammad Ilyas](https://github.com/miksi0078)** · BS Artificial Intelligence, University of Central Punjab, Lahore
 
-## Course roadmap
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Lectures](https://img.shields.io/badge/Lecture_materials-06-176B84)
+![Status](https://img.shields.io/badge/Status-Ongoing-blue)
 
-| Lecture | Topic | Focus |
-|---|---|---|
-| 01 | Python Fundamentals | Variables, data types, operators, input and numerical calculations |
-| 02 | Conditional Statements | Decisions, comparisons, logical operators and input validation |
-| 03 | For Loops | Range, counters, accumulators and repeated calculations |
-| 04 | While Loops | Condition-controlled repetition, validation and menus |
-| 05 | Nested For Loops | Nested iteration, patterns and engineering scenarios |
-| 06 | Smart Parking Management System | Integrating fundamentals into a practical console project |
+This teaching portfolio documents one-to-one Python tutoring for a mechanical engineering professional. It introduces programming fundamentals through engineering scenarios, live code walkthroughs, dry runs, independent exercises and practical projects.
 
-Materials are prepared through Lecture 06. The course is ongoing; preparing capstone materials does not imply that the learner has completed the project.
+## Course materials
 
-## Materials
+All six prepared student-facing lecture packages are available below. Open a lecture folder for its start guide and individual files.
 
-The complete student-facing lecture packages have been prepared, including presentations, PDF notes, notebooks and assignments. The full archive upload is pending. Start with the [lesson outlines and practice examples](https://github.com/miksi0078/BSAI-Python-Track/tree/main/Teaching/Python-for-Engineers).
+| Lecture | Topic | Slides & notebooks | PDFs & practice |
+|---|---|---|---|
+| 01 | [Python Fundamentals](Lecture-01-Python-Fundamentals/) | [Slides](Lecture-01-Python-Fundamentals/Lecture_01_Python_Fundamentals.pptx) · [Notebook](Lecture-01-Python-Fundamentals/Lecture_01_Python_Fundamentals.ipynb) | [Setup](Lecture-01-Python-Fundamentals/Anaconda_Jupyter_Windows_Manual.pdf) · [Practice](Lecture-01-Python-Fundamentals/Lecture_01_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-01-Python-Fundamentals/Lecture_01_Python_Fundamentals.pdf) |
+| 02 | [Conditional Statements](Lecture-02-Conditional-Statements/) | [Slides](Lecture-02-Conditional-Statements/Lecture_02_Conditional_Statements.pptx) · [Notebook](Lecture-02-Conditional-Statements/Lecture_02_Conditional_Statements.ipynb) | [Notes](Lecture-02-Conditional-Statements/Lecture_02_Concept_Notes.pdf) · [Lecture PDF](Lecture-02-Conditional-Statements/Lecture_02_Conditional_Statements.pdf) · [Practice](Lecture-02-Conditional-Statements/Lecture_02_Practice_and_Homework.pdf) |
+| 03 | [For Loops](Lecture-03-For-Loops/) | [Slides](Lecture-03-For-Loops/Lecture_03_For_Loops.pptx) · [Notebook](Lecture-03-For-Loops/Lecture_03_For_Loops.ipynb) | [Notes](Lecture-03-For-Loops/Lecture_03_Concept_Notes.pdf) · [Lecture PDF](Lecture-03-For-Loops/Lecture_03_For_Loops.pdf) · [Practice](Lecture-03-For-Loops/Lecture_03_Practice_and_Homework.pdf) |
+| 04 | [While Loops](Lecture-04-While-Loops/) | [Slides](Lecture-04-While-Loops/Lecture_04_While_Loops.pptx) · [Notebook](Lecture-04-While-Loops/Lecture_04_While_Loops.ipynb) | [Notes](Lecture-04-While-Loops/Lecture_04_Concept_Notes.pdf) · [Practice](Lecture-04-While-Loops/Lecture_04_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-04-While-Loops/Lecture_04_While_Loops.pdf) |
+| 05 | [Nested For Loops](Lecture-05-Nested-For-Loops/) | [Slides](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.pptx) · [Notebook](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.ipynb) | [Notes](Lecture-05-Nested-For-Loops/Lecture_05_Concept_Notes.pdf) · [Lecture PDF](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.pdf) · [Practice](Lecture-05-Nested-For-Loops/Lecture_05_Practice_and_Homework.pdf) |
+| 06 | [Smart Parking Management System](Lecture-06-Smart-Parking-Project/) | [Slides](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.pptx) · [Notebook](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.ipynb) · [Starter](Lecture-06-Smart-Parking-Project/Parking_Project_Starter.ipynb) | [Notes](Lecture-06-Smart-Parking-Project/Lecture_06_Concept_Notes.pdf) · [Practice](Lecture-06-Smart-Parking-Project/Lecture_06_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.pdf) · [Requirements](Lecture-06-Smart-Parking-Project/Parking_Project_Requirements_and_Tests.pdf) |
 
-## Teaching approach
+## Getting started
 
-- Engineering-oriented scenarios and practical problem solving.
-- Concept explanations and code dry runs.
-- Progressive exercises, debugging and independent assignments.
-- Project-based integration of previously studied concepts.
+1. Read the `START_HERE.txt` file inside the relevant lecture folder.
+2. Study the presentation and concept notes.
+3. Open the Jupyter notebook in Jupyter or Google Colab and execute cells in order.
+4. Complete the practice and homework independently before reviewing solutions with the instructor.
 
-## Future updates
+For Windows setup, see the [Anaconda and Jupyter manual](Lecture-01-Python-Fundamentals/Anaconda_Jupyter_Windows_Manual.pdf).
 
-New lecture folders will be added as the teaching sessions progress. Private instructor guides, separate answer keys and learner information are excluded from the public portfolio.
+## Teaching methodology
+
+The course emphasizes problem decomposition, engineering-oriented examples, prediction of output, execution tracing, debugging, independent practice and project-based integration.
+
+## Course status
+
+The course is ongoing. Student materials are prepared through Lecture 06, including the Smart Parking Management System capstone. Prepared materials do not imply that every lesson or assignment has been completed by the learner.
+
+Future lectures will be added in numbered folders as the course progresses. Separate instructor guides, answer keys and learner-specific information are not included.
 
 ## Instructor
 
-[Muhammad Ilyas](https://github.com/miksi0078) — Artificial Intelligence undergraduate and Python tutor.
+**Muhammad Ilyas** — Artificial Intelligence undergraduate and Python tutor.
 
-This repository is an educational portfolio, not a university-accredited course or professional certification.
+[GitHub profile](https://github.com/miksi0078) · [Academic Python portfolio](https://github.com/miksi0078/BSAI-Python-Track)
+
+This is an educational teaching portfolio, not an accredited course or professional certification.
