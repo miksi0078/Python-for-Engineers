@@ -13,7 +13,7 @@ A growing teaching portfolio from one-to-one Python tutoring for a mechanical en
 | 03 | For Loops | Range, counters, accumulators and repeated calculations |
 | 04 | While Loops | Condition-controlled repetition, validation and menus |
 | 05 | Nested For Loops | Nested iteration, patterns and engineering scenarios |
-| 06 | [Smart Parking Management System](Lecture-06-Smart-Parking-Project/) | Integrating fundamentals into a practical console project |
+| 06 | Smart Parking Management System | Integrating fundamentals into a practical console project |
 
 Materials are prepared through Lecture 06. The course is ongoing; preparing capstone materials does not imply that the learner has completed the project.
 
