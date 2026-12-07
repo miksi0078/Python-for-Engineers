@@ -1,2 +1,0 @@
-LECTURE 02 | CONDITIONAL STATEMENTS
-Open the PowerPoint or PDF for the lesson. Open the .ipynb in Jupyter and run cells individually with Shift+Enter. Input cells ask for numeric or text input; enter the requested values. The notebook includes an intentionally wrong grading example for debugging, and practice placeholders for you to complete. No external libraries are required. See the practice PDF for tasks. Loops are a preview only.
