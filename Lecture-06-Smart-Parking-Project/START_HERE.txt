@@ -1,0 +1,11 @@
+LECTURE 06 | SMART PARKING MANAGEMENT SYSTEM
+Prepared by Muhammad Ilyas
+
+1. Open the Lecture 06 PowerPoint or PDF slides.
+2. Read Concept Notes and Project Requirements and Tests.
+3. Open the guided notebook in Jupyter and run the short examples individually.
+4. Build your own solution using Parking_Project_Starter.ipynb.
+5. Use the complete example in the guided notebook only after attempting your own.
+6. Complete Practice and Homework without copying the model solution.
+
+For Jupyter: open Anaconda Navigator > Jupyter Notebook > navigate to the extracted folder. Use Shift+Enter to run a cell. Choose 5 to end the project menu. All data resets when the project cell is run again.

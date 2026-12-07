@@ -1,0 +1,2 @@
+LECTURE 05 | Nested For Loops
+Open the PowerPoint or PDF for class. Open the notebook in Jupyter and run code cells individually (Shift+Enter); input examples require sample responses. Use the practice PDF to attempt exercises independently. No external libraries required.

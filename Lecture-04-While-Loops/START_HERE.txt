@@ -1,0 +1,2 @@
+LECTURE 04 | WHILE LOOPS
+Open the PowerPoint or PDF for slides. Open the .ipynb notebook in Jupyter using Python 3. Execute examples individually with Shift+Enter; input cells wait for a response. No packages required. Practice cells are intentionally unsolved. See concept notes and practice PDF.

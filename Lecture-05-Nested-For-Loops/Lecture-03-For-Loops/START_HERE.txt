@@ -1,0 +1,2 @@
+LECTURE 03 - FOR LOOPS
+Open the slides and notebook. Run interactive cells individually (Shift+Enter). Enter the sample values shown in Markdown. Practice cells are intentionally blank. Use concept notes and homework for revision. No external libraries required. While loops will be covered in Lecture 04.

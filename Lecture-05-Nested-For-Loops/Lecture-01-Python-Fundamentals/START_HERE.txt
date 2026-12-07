@@ -1,0 +1,2 @@
+LECTURE 01 | PYTHON FUNDAMENTALS
+Open the presentation or PDF, then the notebook in Jupyter. Use the Windows setup manual if needed. Run notebook cells in order; enter sample values when prompted. Use positive numbers and a non-zero second number in the calculator. Homework is in a separate PDF. No CSV is required for this lecture.
