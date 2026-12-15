@@ -5,14 +5,14 @@
 **Prepared by [Muhammad Ilyas](https://github.com/miksi0078)** · BS Artificial Intelligence, University of Central Punjab, Lahore
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Lectures](https://img.shields.io/badge/Lecture_materials-06-176B84)
+![Lectures](https://img.shields.io/badge/Lecture_materials-07-176B84)
 ![Status](https://img.shields.io/badge/Status-Ongoing-blue)
 
 This teaching portfolio documents one-to-one Python tutoring for a mechanical engineering professional. It introduces programming fundamentals through engineering scenarios, live code walkthroughs, dry runs, independent exercises and practical projects.
 
 ## Course materials
 
-All six prepared student-facing lecture packages are available below. Open a lecture folder for its start guide and individual files.
+All seven prepared student-facing lecture packages are available below. Open a lecture folder for its start guide and individual files.
 
 | Lecture | Topic | Slides & notebooks | PDFs & practice |
 |---|---|---|---|
@@ -22,6 +22,7 @@ All six prepared student-facing lecture packages are available below. Open a lec
 | 04 | [While Loops](Lecture-04-While-Loops/) | [Slides](Lecture-04-While-Loops/Lecture_04_While_Loops.pptx) · [Notebook](Lecture-04-While-Loops/Lecture_04_While_Loops.ipynb) | [Notes](Lecture-04-While-Loops/Lecture_04_Concept_Notes.pdf) · [Practice](Lecture-04-While-Loops/Lecture_04_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-04-While-Loops/Lecture_04_While_Loops.pdf) |
 | 05 | [Nested For Loops](Lecture-05-Nested-For-Loops/) | [Slides](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.pptx) · [Notebook](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.ipynb) | [Notes](Lecture-05-Nested-For-Loops/Lecture_05_Concept_Notes.pdf) · [Lecture PDF](Lecture-05-Nested-For-Loops/Lecture_05_Nested_For_Loops.pdf) · [Practice](Lecture-05-Nested-For-Loops/Lecture_05_Practice_and_Homework.pdf) |
 | 06 | [Smart Parking Management System](Lecture-06-Smart-Parking-Project/) | [Slides](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.pptx) · [Notebook](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.ipynb) · [Starter](Lecture-06-Smart-Parking-Project/Parking_Project_Starter.ipynb) | [Notes](Lecture-06-Smart-Parking-Project/Lecture_06_Concept_Notes.pdf) · [Practice](Lecture-06-Smart-Parking-Project/Lecture_06_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-06-Smart-Parking-Project/Lecture_06_Smart_Parking_Project.pdf) · [Requirements](Lecture-06-Smart-Parking-Project/Parking_Project_Requirements_and_Tests.pdf) |
+| 07 | [String Fundamentals](Lecture-07-String-Fundamentals/) | [Slides](Lecture-07-String-Fundamentals/Lecture_07_String_Fundamentals.pptx) · [Notebook](Lecture-07-String-Fundamentals/Lecture_07_String_Fundamentals.ipynb) · [Practice notebook](Lecture-07-String-Fundamentals/Lecture_07_Practice.ipynb) | [Notes](Lecture-07-String-Fundamentals/Lecture_07_Concept_Notes.pdf) · [Practice](Lecture-07-String-Fundamentals/Lecture_07_Practice_and_Homework.pdf) · [Lecture PDF](Lecture-07-String-Fundamentals/Lecture_07_String_Fundamentals.pdf) |
 
 ## Getting started
 
@@ -38,7 +39,7 @@ The course emphasizes problem decomposition, engineering-oriented examples, pred
 
 ## Course status
 
-The course is ongoing. Student materials are prepared through Lecture 06, including the Smart Parking Management System capstone. Prepared materials do not imply that every lesson or assignment has been completed by the learner.
+The course is ongoing. Seven lectures have been delivered through Lecture 07 (String Fundamentals), as of December 16, 2026. Student materials are available through Lecture 07, including the Lecture 06 Smart Parking Management System project. Prepared materials do not imply that every lesson or assignment has been completed by the learner.
 
 Future lectures will be added in numbered folders as the course progresses. Separate instructor guides, answer keys and learner-specific information are not included.
 
