@@ -39,7 +39,7 @@ The course emphasizes problem decomposition, engineering-oriented examples, pred
 
 ## Course status
 
-The course is ongoing. Seven lectures have been delivered through Lecture 07 (String Fundamentals), as of December 16, 2026. Student materials are available through Lecture 07, including the Lecture 06 Smart Parking Management System project. Prepared materials do not imply that every lesson or assignment has been completed by the learner.
+The course is ongoing. Nine lectures have been delivered. Lectures 08 and 09 were both delivered successfully. Student materials are available through Lecture 07, including the Lecture 06 Smart Parking Management System project. Prepared materials do not imply that every lesson or assignment has been completed by the learner.
 
 Future lectures will be added in numbered folders as the course progresses. Separate instructor guides, answer keys and learner-specific information are not included.
 
