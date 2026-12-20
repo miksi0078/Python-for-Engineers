@@ -1,0 +1,6 @@
+LECTURE 08 | STRING METHODS & TEXT PROCESSING
+1. Open the presentation (PPTX or PDF).
+2. Open Lecture_08_String_Methods.ipynb; run 15 independent examples.
+3. Open Lecture_08_Practice.ipynb; six blank code cells for tasks.
+4. Use notes and worksheet for review.
+Python 3 only; no external Python libraries.

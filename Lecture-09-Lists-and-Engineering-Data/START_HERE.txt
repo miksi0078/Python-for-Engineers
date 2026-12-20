@@ -1,0 +1,7 @@
+LECTURE 09 | Lists and Engineering Data
+
+1. Review Lecture_09_Visual_Slides.pptx.
+2. Open Lecture_09_Teaching_and_Practice.ipynb in Jupyter or Colab and run the 15 examples.
+3. Complete the six practice missions in the blank cells.
+
+Python 3 only; no external packages required.
